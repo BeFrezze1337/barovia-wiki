@@ -1,0 +1,24 @@
+# Barovia-Wiki – Quartz-Konfiguration
+# Nur Seiten mit  publish: true  werden veröffentlicht.
+extends: default
+configuration:
+  pageTitle: Barovia – Das Wiki der Gruppe
+  pageTitleSuffix: " · Barovia"
+  locale: de-DE
+  baseUrl: befrezze1337.github.io/barovia-wiki
+  publishAssets: referenced
+  theme:
+    typography:
+      header: Cinzel
+      body: Crimson Pro
+plugins:
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
+  - source: "@quartz-themes/core"
+    enabled: true
+    options:
+      theme: its-theme
+      variation: ttrpg-dnd
+      mode: both
+  - source: "@quartz-community/cname"
+    enabled: false
