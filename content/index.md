@@ -2,7 +2,7 @@
 publish: true
 title: Barovia – Das Wiki der Gruppe
 created: 2026-12-19T18:48:51.071Z
-modified: 2026-12-19T18:48:51.072Z
+modified: 2026-12-19T19:30:18.381Z
 tags:
   - start
 ---
@@ -17,5 +17,4 @@ tags:
 
 ## Bisher
 - [[Chronik (Wiki)|Chronik]] – was bisher geschah
-- [[Madame Evas Weissagung (Wiki)|Madame Evas Weissagung]]
 - [[Karte von Barovia (Wiki)|Karte von Barovia]]
