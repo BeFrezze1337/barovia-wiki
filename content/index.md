@@ -1,6 +1,6 @@
 ---
 publish: true
-title: Barovia – Das Wiki der Gruppe
+title: Heroische Haudegen - Das Wiki
 created: 2026-12-19T18:48:51.071Z
 modified: 2026-12-19T20:05:19.506Z
 tags:
