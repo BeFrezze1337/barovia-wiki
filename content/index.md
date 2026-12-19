@@ -2,7 +2,7 @@
 publish: true
 title: Barovia – Das Wiki der Gruppe
 created: 2026-12-19T18:48:51.071Z
-modified: 2026-12-19T19:35:19.161Z
+modified: 2026-12-19T20:05:19.506Z
 tags:
   - start
 ---
@@ -18,3 +18,7 @@ tags:
 ## Bisher
 - [[Chronik (Wiki)|Chronik]] – Was bisher geschah:
 - [[Karte von Barovia (Wiki)|Karte von Barovia]]
+
+## Die Gruppe
+- [Orik](https://befrezze1337.github.io/barovia-wiki/gruppe/orik) · [Poppy](https://befrezze1337.github.io/barovia-wiki/gruppe/poppy) · [Elaria](https://befrezze1337.github.io/barovia-wiki/gruppe/elaria) · [Elora](https://befrezze1337.github.io/barovia-wiki/gruppe/elora)
+- ✏️ [[So bearbeitet ihr eure Seite (Wiki)|So bearbeitet ihr eure Charakterseite]]
