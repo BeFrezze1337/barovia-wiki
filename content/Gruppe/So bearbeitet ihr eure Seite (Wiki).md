@@ -2,7 +2,7 @@
 publish: true
 title: So bearbeitet ihr eure Seite
 created: 2026-12-19T20:05:13.851Z
-modified: 2026-12-19T20:05:13.852Z
+modified: 2026-12-19T20:11:26.894Z
 tags:
   - gruppe
   - anleitung
@@ -30,13 +30,13 @@ tags:
 5. Nach etwa 1–2 Minuten ist die Änderung im Wiki. Falls nicht: Seite neu laden.
 
 ## Kleine Formatierungshilfe
-| So schreibt ihr … | … so sieht es aus |
-|---|---|
-| `**fett**` | **fett** |
-| `*kursiv*` | *kursiv* |
-| `- Punkt` | Aufzählungspunkt |
-| `### Abend 2` | neue Zwischenüberschrift |
-| `[[Ismark Kolyanovich (Wiki)\|Ismark]]` | Link auf eine andere Wiki-Seite |
+| So schreibt ihr …       | … so sieht es aus               |
+| ----------------------- | ------------------------------- |
+| `**fett**`              | **fett**                        |
+| `*kursiv*`              | *kursiv*                        |
+| `- Punkt`               | Aufzählungspunkt                |
+| `### Abend 2`           | neue Zwischenüberschrift        |
+| `[[TEXT (Wiki)\|TEXT]]` | Link auf eine andere Wiki-Seite |
 
 Links funktionieren nur auf Seiten, die schon im Wiki sichtbar sind.
 
