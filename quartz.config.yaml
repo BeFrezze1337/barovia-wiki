@@ -2,7 +2,7 @@
 # Nur Seiten mit  publish: true  werden veröffentlicht.
 extends: default
 configuration:
-  pageTitle: Heroische Haudegen – Fluch des Strahd - Das Wiki
+  pageTitle: Heroische Haudegen - Das Wiki
   pageTitleSuffix: " · Barovia"
   locale: de-DE
   baseUrl: befrezze1337.github.io/barovia-wiki
