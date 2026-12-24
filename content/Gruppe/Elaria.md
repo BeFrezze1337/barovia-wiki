@@ -14,8 +14,8 @@ tags:
 ![[Bilder/Eingefügt/47D9073E-8ED0-47F9-AC0C-BC5019FB7F02.jpeg|300]]
 
 ## Steckbrief
-- **Volk:** _(eintragen)_
-- **Klasse:** Druidin
+- **Volk:** _Aasimar_
+- **Klasse:** _Druidin_
 - **Alter:** _(eintragen)_
 - **Herkunft:** _(eintragen)_
 
